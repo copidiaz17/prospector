@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Variables de entorno — NUNCA commitear (contienen ANTHROPIC_API_KEY)
+.env
+**/.env
+*.env
+
+# Base de datos local y exportaciones
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+
+# Build del frontend
+frontend/dist/
+
+# Logs / temporales / SO
+*.log
+.DS_Store
